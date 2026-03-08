@@ -1,0 +1,734 @@
+
+html {
+	font-size:62.5%;
+}
+* {
+	margin: 0;
+	padding: 0;
+}
+ul, li {
+	list-style: none;
+}
+input {
+	border: none;
+}
+body {
+  width: 144rem;
+}.login-sign-in-screen-2-tKH {
+  width: 100%;
+  height: 102.4rem;
+  position: relative;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+.login-sign-in-screen-2-tKH .app-name-DMZ {
+  width: 38.7rem;
+  height: 5.2rem;
+  position: absolute;
+  left: 0.5rem;
+  top: 4.2rem;
+}
+.login-sign-in-screen-2-tKH .app-name-DMZ .linguaconnect-x4F {
+  width: 30.9rem;
+  height: 5.2rem;
+  position: absolute;
+  left: 7.8rem;
+  top: 0;
+  font-size: 4rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #0d1b2a;
+  font-family: Kodchasan, 'Source Sans Pro';
+  white-space: nowrap;
+}
+.login-sign-in-screen-2-tKH .app-name-DMZ .logo-47H {
+  width: 10.3rem;
+  height: 2.9rem;
+  position: absolute;
+  left: 0;
+  top: 1.2rem;
+  object-fit: cover;
+  vertical-align: top;
+}
+.login-sign-in-screen-2-tKH .pic-CDV {
+  width: 56rem;
+  height: 65.5rem;
+  position: absolute;
+  left: 6.1rem;
+  top: 15.7rem;
+  object-fit: contain;
+  vertical-align: top;
+}
+.login-sign-in-screen-2-tKH .sign-in-vfH {
+  width: 48.0174rem;
+  height: 47.7rem;
+  position: absolute;
+  left: 81.9rem;
+  top: 20.4rem;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  border-radius: 1.9033rem;
+}
+.login-sign-in-screen-2-tKH .sign-in-vfH .auto-group-llnb-f75 {
+  margin: 0rem 0.054rem 3.082rem 0rem;
+  width: calc(100% - 0.0536rem);
+  height: 41.4181rem;
+  position: relative;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .sign-in-vfH .auto-group-llnb-f75 .email-nBh {
+  box-sizing: border-box;
+  padding: 2.7rem 2.5rem 2.318rem 2.5rem;
+  width: 47.9637rem;
+  height: 7.5181rem;
+  position: absolute;
+  left: 0;
+  top: 10.5rem;
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1.2125;
+  color: #7d7d7d;
+  font-family: Inter, 'Source Sans Pro';
+  white-space: nowrap;
+  border: solid 0.1903rem #000000;
+  border-radius: 1.9033rem;
+}
+.login-sign-in-screen-2-tKH .sign-in-vfH .auto-group-llnb-f75 .password-14T {
+  box-sizing: border-box;
+  padding: 2.6rem 2.5rem 2.418rem 2.5rem;
+  width: 47.9637rem;
+  height: 7.5181rem;
+  position: absolute;
+  left: 0;
+  top: 20.5rem;
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1.2125;
+  color: #7d7d7d;
+  font-family: Inter, 'Source Sans Pro';
+  white-space: nowrap;
+  border: solid 0.1903rem #000000;
+  border-radius: 1.9033rem;
+}
+.login-sign-in-screen-2-tKH .sign-in-vfH .auto-group-llnb-f75 .sign-in-eNK {
+  box-sizing: border-box;
+  padding-bottom: 0rem;
+  width: 47.9637rem;
+  height: 41.4181rem;
+  position: absolute;
+  left: 0;
+  top: 0;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  border-radius: 1.9033rem;
+}
+.login-sign-in-screen-2-tKH .sign-in-vfH .auto-group-llnb-f75 .sign-in-eNK .auto-group-mnq5-yfV {
+  box-sizing: border-box;
+  padding: 0rem 0.364rem 2.6rem 16.6rem;
+  width: 100%;
+  align-items: flex-end;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .sign-in-vfH .auto-group-llnb-f75 .sign-in-eNK .auto-group-mnq5-yfV .sign-in-JBy {
+  margin: 0rem 15.6rem 22.1rem 0rem;
+  font-size: 4.568rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #000000;
+  font-family: Poppins, 'Source Sans Pro';
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .sign-in-vfH .auto-group-llnb-f75 .sign-in-eNK .auto-group-mnq5-yfV .forgot-password--27y {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #000000;
+  font-family: Poppins, 'Source Sans Pro';
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .sign-in-vfH .auto-group-llnb-f75 .sign-in-eNK .auto-group-fruq-kJs {
+  width: 100%;
+  height: 7.5181rem;
+  font-size: 3.0453rem;
+  font-weight: 700;
+  line-height: 1.2125;
+  color: #ffffff;
+  font-family: Inter, 'Source Sans Pro';
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #718355;
+  border-radius: 1.9033rem;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .sign-in-vfH .or-Dy9 {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .sign-in-vfH .or-Dy9 .line-1-Nr3 {
+  margin: 0.174rem 3.3rem 0rem 0rem;
+  width: 18.8rem;
+  height: 0.1736rem;
+  background-color: #000000;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .sign-in-vfH .or-Dy9 .or-Vvf {
+  margin-right: 3.2rem;
+  font-size: 2.6171rem;
+  font-weight: 500;
+  line-height: 1.2125;
+  color: #000000;
+  font-family: Inter, 'Source Sans Pro';
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .sign-in-vfH .or-Dy9 .line-2-2vb {
+  margin-top: 0.1745rem;
+  width: 19.0174rem;
+  height: 0.1745rem;
+  background-color: #000000;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .sign-in-2-kbh {
+  width: 47.8rem;
+  height: 4.2rem;
+  position: absolute;
+  left: 81.9rem;
+  top: 71rem;
+  display: flex;
+  align-items: center;
+}
+.login-sign-in-screen-2-tKH .sign-in-2-kbh .google-tC7 {
+  margin-right: 10.2rem;
+  width: 18.8rem;
+  height: 100%;
+  position: relative;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .sign-in-2-kbh .google-tC7 .icon-google-icon-Rxj {
+  width: 2.5rem;
+  height: 2.5rem;
+  position: absolute;
+  left: 4.1rem;
+  top: 0.8rem;
+  object-fit: contain;
+  vertical-align: top;
+}
+.login-sign-in-screen-2-tKH .sign-in-2-kbh .google-tC7 .google-kVD {
+  width: 7.2rem;
+  height: 3rem;
+  position: absolute;
+  left: 7.7rem;
+  top: 0.6rem;
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.0082rem;
+  color: #200e32;
+  font-family: Poppins, 'Source Sans Pro';
+  white-space: nowrap;
+}
+.login-sign-in-screen-2-tKH .sign-in-2-kbh .google-tC7 .rectangle-220-T8j {
+  width: 18.8rem;
+  height: 4.2rem;
+  position: absolute;
+  left: 0;
+  top: 0;
+  border: solid 0.1rem #000000;
+  box-sizing: border-box;
+  border-radius: 0.7503rem;
+}
+.login-sign-in-screen-2-tKH .sign-in-2-kbh .facebook-mfD {
+  width: 18.8rem;
+  height: 100%;
+  position: relative;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .sign-in-2-kbh .facebook-mfD .icon-facebook-v1-icon-8Vm {
+  width: 2.8rem;
+  height: 2.8rem;
+  position: absolute;
+  left: 3.1rem;
+  top: 0.7rem;
+  object-fit: contain;
+  vertical-align: top;
+}
+.login-sign-in-screen-2-tKH .sign-in-2-kbh .facebook-mfD .facebook-TH9 {
+  width: 9.9rem;
+  height: 3rem;
+  position: absolute;
+  left: 6.6rem;
+  top: 0.6rem;
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.0082rem;
+  color: #200e32;
+  font-family: Poppins, 'Source Sans Pro';
+  white-space: nowrap;
+}
+.login-sign-in-screen-2-tKH .sign-in-2-kbh .facebook-mfD .rectangle-221-Lbq {
+  width: 18.8rem;
+  height: 4.2rem;
+  position: absolute;
+  left: 0;
+  top: 0;
+  border: solid 0.1rem #000000;
+  box-sizing: border-box;
+  border-radius: 0.7503rem;
+}
+.login-sign-in-screen-2-tKH .languages-Fio {
+  width: 11.8rem;
+  height: 3.4rem;
+  position: absolute;
+  left: 126.6rem;
+  top: 6.1rem;
+  display: flex;
+  align-items: center;
+}
+.login-sign-in-screen-2-tKH .languages-Fio .english-am5 {
+  margin-right: 0.1rem;
+  font-size: 2.75rem;
+  font-weight: 400;
+  line-height: 1.2125;
+  color: #000000;
+  font-family: Inter, 'Source Sans Pro';
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .languages-Fio .icon-nav-arrow-down-KTm {
+  margin-top: 0.2rem;
+  width: 1.6rem;
+  height: 0.8rem;
+  object-fit: contain;
+  vertical-align: top;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo {
+  width: 144rem;
+  height: 102.4rem;
+  position: absolute;
+  left: 0;
+  top: 0;
+  background-color: rgba(0, 0, 0, 0.6000000238);
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .rectangle-268-PyR {
+  width: 97.2rem;
+  height: 72.2rem;
+  position: absolute;
+  left: 24.1rem;
+  top: 16.9rem;
+  background-color: #ffffff;
+  border-radius: 1rem;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH {
+  width: 97.2rem;
+  height: 70.8rem;
+  position: absolute;
+  left: 24.1rem;
+  top: 15.7rem;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .atas-4Js {
+  box-sizing: border-box;
+  padding: 1.859rem 2.526rem 1.859rem 2.102rem;
+  width: 100%;
+  height: 6.3rem;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 0.4rem 0.4rem rgba(0, 0, 0, 0.25);
+  background-color: #ffffff;
+  border-radius: 1rem;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .atas-4Js .icon-google-icon-B8b {
+  margin-right: 75.1801rem;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .atas-4Js .icon-google-icon-B8b .auto-group-evzk-iPR {
+  margin-right: 1.902rem;
+  width: 2.5026rem;
+  height: 2.582rem;
+  position: relative;
+  object-fit: contain;
+  vertical-align: top;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .atas-4Js .icon-google-icon-B8b .sign-in-with-google-SaK {
+  margin-bottom: 0.1623rem;
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.0049rem;
+  color: #606060;
+  font-family: Poppins, 'Source Sans Pro';
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .atas-4Js .bi-x-jpK {
+  margin-bottom: 0.0001rem;
+  width: 1.3877rem;
+  height: 1.4914rem;
+  object-fit: contain;
+  vertical-align: top;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j {
+  box-sizing: border-box;
+  padding: 5.9rem 35.1rem 0rem 36.6rem;
+  width: 100%;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .atas-2-9NF {
+  margin: 0rem 1rem 2.681rem 0rem;
+  width: 24.5rem;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .atas-2-9NF .icon-google-icon-511 {
+  margin: 0rem 0rem 2.2rem 0.1rem;
+  width: 5rem;
+  height: 5rem;
+  position: relative;
+  object-fit: contain;
+  vertical-align: top;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .atas-2-9NF .auto-group-at7m-bEF {
+  width: 100%;
+  height: 5.9rem;
+  position: relative;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .atas-2-9NF .auto-group-at7m-bEF .to-continue-9Wf {
+  width: 9.3rem;
+  height: 2.4rem;
+  position: absolute;
+  left: 7.5rem;
+  top: 3.5rem;
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.0066rem;
+  color: #606060;
+  font-family: Poppins, 'Source Sans Pro';
+  white-space: nowrap;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .atas-2-9NF .auto-group-at7m-bEF .choose-an-account-eCX {
+  width: 24.5rem;
+  height: 3.8rem;
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 2.5rem;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.0102rem;
+  color: #000000;
+  font-family: Poppins, 'Source Sans Pro';
+  white-space: nowrap;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w {
+  margin-bottom: 1.5rem;
+  width: 100%;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .account-1-JH5 {
+  margin-bottom: 1.4rem;
+  width: 100%;
+  height: 6.4192rem;
+  border-bottom: solid 0.1rem rgba(0, 0, 0, 0.200000003);
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .account-1-JH5 .auto-group-q5ew-r3h {
+  width: 100%;
+  height: 4.6192rem;
+  display: flex;
+  align-items: center;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .account-1-JH5 .auto-group-q5ew-r3h .auto-group-fq8k-bX5 {
+  margin-right: 0.6779rem;
+  width: 4.6192rem;
+  height: 100%;
+  font-size: 2.8rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.0115rem;
+  color: #ffffff;
+  font-family: Poppins, 'Source Sans Pro';
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #b57979;
+  border-radius: 2.3096rem;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .account-1-JH5 .auto-group-q5ew-r3h .auto-group-nbxs-4vT {
+  margin: 0.226rem 0rem 0.173rem 0rem;
+  width: 20.2rem;
+  height: calc(100% - 0.3986rem);
+  position: relative;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .account-1-JH5 .auto-group-q5ew-r3h .auto-group-nbxs-4vT .account-name-PSw {
+  width: 13.5rem;
+  height: 2.7rem;
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 1.8rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.0074rem;
+  color: #000000;
+  font-family: Poppins, 'Source Sans Pro';
+  white-space: nowrap;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .account-1-JH5 .auto-group-q5ew-r3h .auto-group-nbxs-4vT .accountnamegmailcom-66T {
+  width: 20.2rem;
+  height: 2.3rem;
+  position: absolute;
+  left: 0;
+  top: 1.9207rem;
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.0061rem;
+  color: #828282;
+  font-family: Poppins, 'Source Sans Pro';
+  white-space: nowrap;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .account-2-x8f {
+  margin-bottom: 1.4rem;
+  width: 100%;
+  height: 6.4rem;
+  border-bottom: solid 0.1rem rgba(0, 0, 0, 0.200000003);
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .account-2-x8f .auto-group-2q4w-gaT {
+  width: 100%;
+  height: 4.6192rem;
+  display: flex;
+  align-items: center;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .account-2-x8f .auto-group-2q4w-gaT .auto-group-jkso-Rnw {
+  margin-right: 0.6779rem;
+  width: 4.6192rem;
+  height: 100%;
+  font-size: 2.8rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.0115rem;
+  color: #ffffff;
+  font-family: Poppins, 'Source Sans Pro';
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #718355;
+  border-radius: 2.3096rem;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .account-2-x8f .auto-group-2q4w-gaT .auto-group-kuqv-J63 {
+  margin: 0.226rem 0rem 0.173rem 0rem;
+  width: 20.2rem;
+  height: calc(100% - 0.3986rem);
+  position: relative;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .account-2-x8f .auto-group-2q4w-gaT .auto-group-kuqv-J63 .account-name-p4P {
+  width: 13.5rem;
+  height: 2.7rem;
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 1.8rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.0074rem;
+  color: #000000;
+  font-family: Poppins, 'Source Sans Pro';
+  white-space: nowrap;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .account-2-x8f .auto-group-2q4w-gaT .auto-group-kuqv-J63 .accountnamegmailcom-vdD {
+  width: 20.2rem;
+  height: 2.3rem;
+  position: absolute;
+  left: 0;
+  top: 1.9207rem;
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.0061rem;
+  color: #828282;
+  font-family: Poppins, 'Source Sans Pro';
+  white-space: nowrap;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .account-3-bDZ {
+  margin-bottom: 2rem;
+  width: 100%;
+  height: 6.4rem;
+  border-bottom: solid 0.1rem rgba(0, 0, 0, 0.200000003);
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .account-3-bDZ .auto-group-6vbh-jqZ {
+  width: 100%;
+  height: 4.6192rem;
+  display: flex;
+  align-items: center;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .account-3-bDZ .auto-group-6vbh-jqZ .auto-group-gudd-Hs5 {
+  margin-right: 0.6779rem;
+  width: 4.6192rem;
+  height: 100%;
+  font-size: 2.8rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.0115rem;
+  color: #ffffff;
+  font-family: Poppins, 'Source Sans Pro';
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #3c5a99;
+  border-radius: 2.3096rem;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .account-3-bDZ .auto-group-6vbh-jqZ .auto-group-vdro-Avs {
+  margin: 0.226rem 0rem 0.173rem 0rem;
+  width: 20.2rem;
+  height: calc(100% - 0.3986rem);
+  position: relative;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .account-3-bDZ .auto-group-6vbh-jqZ .auto-group-vdro-Avs .account-name-VTM {
+  width: 13.5rem;
+  height: 2.7rem;
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 1.8rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.0074rem;
+  color: #000000;
+  font-family: Poppins, 'Source Sans Pro';
+  white-space: nowrap;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .account-3-bDZ .auto-group-6vbh-jqZ .auto-group-vdro-Avs .accountnamegmailcom-Ccf {
+  width: 20.2rem;
+  height: 2.3rem;
+  position: absolute;
+  left: 0;
+  top: 1.9207rem;
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.0061rem;
+  color: #828282;
+  font-family: Poppins, 'Source Sans Pro';
+  white-space: nowrap;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .another-account-5RZ {
+  box-sizing: border-box;
+  padding: 0 0.2rem;
+  width: 100%;
+  height: 6rem;
+  border-bottom: solid 0.1rem rgba(0, 0, 0, 0.200000003);
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .another-account-5RZ .auto-group-yh5y-25u {
+  width: 24rem;
+  height: 4.2rem;
+  display: flex;
+  align-items: center;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .another-account-5RZ .auto-group-yh5y-25u .codicon-account-yG3 {
+  margin-right: 0.9rem;
+  width: 4.2rem;
+  height: 4.2rem;
+  object-fit: contain;
+  vertical-align: top;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .account-M6w .another-account-5RZ .auto-group-yh5y-25u .use-another-account-WWs {
+  margin-top: 0.3rem;
+  font-size: 1.8rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.0074rem;
+  color: #000000;
+  font-family: Poppins, 'Source Sans Pro';
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .to-continue-google-will-share-your-name-email-address-language-preference-and-profile-picture-with-company-privacy-and-terms-of-services-mhh {
+  margin-right: 0.7rem;
+  max-width: 22.4rem;
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.0061rem;
+  color: #828282;
+  font-family: Poppins, 'Source Sans Pro';
+  flex-shrink: 0;
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .to-continue-google-will-share-your-name-email-address-language-preference-and-profile-picture-with-company-privacy-and-terms-of-services-mhh .to-continue-google-will-share-your-name-email-address-language-preference-and-profile-picture-with-company-privacy-and-terms-of-services-mhh-sub-0 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.0061rem;
+  color: #828282;
+  font-family: Poppins, 'Source Sans Pro';
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .to-continue-google-will-share-your-name-email-address-language-preference-and-profile-picture-with-company-privacy-and-terms-of-services-mhh .to-continue-google-will-share-your-name-email-address-language-preference-and-profile-picture-with-company-privacy-and-terms-of-services-mhh-sub-1 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.0061rem;
+  color: #657cf3;
+  font-family: Poppins, 'Source Sans Pro';
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .to-continue-google-will-share-your-name-email-address-language-preference-and-profile-picture-with-company-privacy-and-terms-of-services-mhh .to-continue-google-will-share-your-name-email-address-language-preference-and-profile-picture-with-company-privacy-and-terms-of-services-mhh-sub-2 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.0061rem;
+  color: #828282;
+  font-family: Poppins, 'Source Sans Pro';
+}
+.login-sign-in-screen-2-tKH .backgorund-rCo .google-KMH .auto-group-iyfh-22j .to-continue-google-will-share-your-name-email-address-language-preference-and-profile-picture-with-company-privacy-and-terms-of-services-mhh .to-continue-google-will-share-your-name-email-address-language-preference-and-profile-picture-with-company-privacy-and-terms-of-services-mhh-sub-3 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.0061rem;
+  color: #657cf3;
+  font-family: Poppins, 'Source Sans Pro';
+}

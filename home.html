@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home - LinguaConnect</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Kodchasan:700"/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:400,700"/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:400,500,600,700"/>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Poppins, sans-serif; background: #fff; color: #000; font-size: 16px; }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 3rem;
+      border-bottom: 1px solid #eee;
+      position: sticky;
+      top: 0;
+      background: #fff;
+      z-index: 200;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      text-decoration: none;
+      color: #0d1b2a;
+    }
+    .brand-name { font-family: Kodchasan, sans-serif; font-size: 1.6rem; font-weight: 700; }
+    .brand img { width: 2.8rem; height: auto; }
+    .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+    .nav-links a {
+      text-decoration: none;
+      font-family: Roboto, sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #aaa;
+      transition: color 0.2s;
+    }
+    .nav-links a.active, .nav-links a:hover { color: #000; text-decoration: underline; }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 4rem 2rem 2.5rem;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .hero.visible { opacity: 1; transform: translateY(0); }
+    .hero h1 { font-size: 2.4rem; font-weight: 700; line-height: 1.4; }
+    .hero h1 .green { color: #718355; }
+    .hero p { margin-top: 0.6rem; font-size: 1.1rem; color: #606060; font-weight: 500; }
+
+    /* Features */
+    .features { padding: 3rem 4rem; max-width: 1100px; margin: 0 auto; }
+    .features-row { display: flex; justify-content: center; gap: 3rem; margin-bottom: 3rem; }
+    .feature-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0.8rem;
+      flex: 1;
+      max-width: 300px;
+      padding: 1.5rem;
+      border-radius: 12px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    .feature-card.visible { opacity: 1; transform: translateY(0); }
+    .feature-card:hover { transform: translateY(-6px); box-shadow: 0 8px 24px rgba(0,0,0,0.1); }
+    .feature-card img { width: 3.2rem; height: 3.2rem; object-fit: contain; }
+    .feature-card .title { font-size: 1rem; font-weight: 600; }
+    .feature-card .desc { font-size: 0.88rem; color: #444; line-height: 1.6; }
+
+    /* Hamburger */
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+    .hamburger span { width: 22px; height: 2.5px; background: #000; border-radius: 3px; transition: 0.3s; }
+
+    @media (max-width: 900px) {
+      nav { padding: 1rem 1.5rem; }
+      .hamburger { display: flex; }
+      .nav-links {
+        display: none; flex-direction: column;
+        position: absolute; top: 60px; left: 0; right: 0;
+        background: #fff; padding: 1.5rem; gap: 1.2rem;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1); z-index: 100;
+      }
+      .nav-links.open { display: flex; }
+      .features { padding: 2rem 1.5rem; }
+      .features-row { gap: 1.5rem; }
+      .hero h1 { font-size: 2rem; }
+    }
+    @media (max-width: 600px) {
+      .features-row { flex-direction: column; align-items: center; }
+      .feature-card { max-width: 100%; }
+      .hero h1 { font-size: 1.6rem; }
+      .hero p { font-size: 0.95rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="home.html" class="brand">
+    <img src="./assets/logo-ZBM.png" alt="logo"/>
+    <span class="brand-name">LinguaConnect</span>
+  </a>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="home.html" class="active">Home</a></li>
+    <li><a href="profile.html">Profile</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#help">Help</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="hero">
+  <h1><span class="green">Language</span> and <span class="green">Cultural</span> exchanges</h1>
+  <p>learn a new culture, a new language and make new friends</p>
+</section>
+
+<section class="features">
+  <!-- Baris 1: 3 kartu -->
+  <div class="features-row">
+    <div class="feature-card">
+      <img src="./assets/global-learning-global-learning-education.png" alt="Collaborative Activities"/>
+      <span class="title">Collaborative Activities</span>
+      <span class="desc">Users can join joint activities, such as virtual cooking classes, virtual tours of historical places, or book discussions, to enhance the cultural experience</span>
+    </div>
+    <div class="feature-card">
+      <img src="./assets/definition-search-book.png" alt="Language Partner Search"/>
+      <span class="title">Language Partner Search</span>
+      <span class="desc">Users can search for speaking partners based on the language they want to learn or their country of origin</span>
+    </div>
+    <div class="feature-card">
+      <img src="./assets/group-meeting-call-group-meeting-call-work.png" alt="Thematic Group Chats"/>
+      <span class="title">Thematic Group Chats</span>
+      <span class="desc">Thematic groups for specialized discussions on specific cultures, traditions, or topics, allowing users to connect on a deeper level</span>
+    </div>
+  </div>
+  <!-- Baris 2: 2 kartu -->
+  <div class="features-row">
+    <div class="feature-card">
+      <img src="./assets/person.png" alt="Personalized User Profiles"/>
+      <span class="title">Personalized User Profiles</span>
+      <span class="desc">Each user has a personal profile with language preferences, cultural interests, and language proficiency levels to achieve</span>
+    </div>
+    <div class="feature-card">
+      <img src="./assets/icon-calendar.png" alt="Flexible Meeting Schedule"/>
+      <span class="title">Flexible Meeting Schedule</span>
+      <span class="desc">Meeting scheduling facility to ensure convenience and flexibility in time sharing</span>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Hamburger toggle
+  document.getElementById('hamburger').addEventListener('click', () => {
+    document.getElementById('navLinks').classList.toggle('open');
+  });
+
+  // Scroll reveal animation
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 100);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+
+  document.querySelectorAll('.hero, .feature-card').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
